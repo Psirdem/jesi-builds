@@ -21,7 +21,8 @@ Open the [latest release](https://github.com/Psirdem/jesi-builds/releases/latest
 
 | Computer | File | Notes |
 | --- | --- | --- |
-| Windows 10 or 11 (64-bit) | `Dzesi_<version>_x64_en-US.msi` | Standard Windows installer |
+| Windows 10 or 11 (64-bit) | `Dzesi_<version>_x64-setup.exe` | Installs for you, no administrator needed |
+| Windows, for every account on a PC | `Dzesi_<version>_x64_en-US.msi` | Installs for everyone on the PC |
 | Ubuntu, Debian, Linux Mint | `Dzesi_<version>_amd64.deb` | Ubuntu 22.04 or later, Debian 12 or later |
 | Any other Linux (64-bit) | `Dzesi_<version>_amd64.AppImage` | Runs without installing |
 
@@ -34,7 +35,7 @@ Dzesi isn't code-signed yet, so your computer may warn you the first time you op
 
 ### Windows
 
-1. Double-click the `.msi` file and follow the installer.
+1. Double-click the `-setup.exe` file and follow the installer. (Installed Dzesi from an `.msi` before? It keeps updating by itself: no need to switch.)
 2. If Windows says **"Windows protected your PC"**, click **More info**, then **Run anyway**.
 3. Open Dzesi from the Start menu.
 
